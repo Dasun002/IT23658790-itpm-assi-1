@@ -1,0 +1,17 @@
+# IT23658790 - Assignment 1 Dependencies
+# Python packages required for Chat Sinhala transliteration testing
+
+# Web automation framework
+playwright>=1.59.0
+
+# Excel file manipulation
+openpyxl>=3.1.5
+
+# Additional dependencies (automatically installed with playwright)
+# greenlet>=3.5.0
+# pyee>=13.0.1
+# typing-extensions>=4.15.0
+
+# Installation Instructions:
+# 1. pip install -r IT23658790_requirement.txt
+# 2. playwright install
